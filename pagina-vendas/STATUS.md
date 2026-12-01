@@ -1,3 +1,13 @@
+# Cakto e Meta automáticos | 30/11/2026
+
+- Proprietário solicitou que ambos carreguem na abertura, sem depender de novo aceite. Meta e Cakto iniciam em estado automatic quando não há preferência anterior.
+- Desativação já salva continua respeitada. Ativar novamente não duplica scripts nem PageView.
+- Aviso e política atualizados para descrever medição automática e opção de desativação. Ausência de escolha não é registrada como aceite.
+- UTMs são encaminhadas pelo script oficial da Cakto, sem criar eventos Purchase ou InitiateCheckout na página de apresentação.
+- Testes: seis cenários isolados de preferência e repetição, sem duplicar scripts/PageView. Navegador em origem local sem escolha salva confirmou Meta e Cakto loaded e cinco UTMs no checkout antes de qualquer clique; amostra e retorno preservaram UTMs. Desativar e recarregar removeu ambos.
+
+---
+
 # Novo ângulo: guia para conversas difíceis | 26/11/2026
 
 - Proprietário solicitou reposicionamento e informou que ajustará o produto para esta oferta. Personalização descrita como adaptação pelo adulto, sem inventar tecnologia ou autoria clínica.

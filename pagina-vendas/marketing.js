@@ -65,12 +65,14 @@
     window.fbq('track', 'PageView');
   };
   const choice = read();
-  // PageView na abertura por instrução do proprietário em 25/11/2026.
+  // Meta e Cakto na abertura por instrução do proprietário em 30/11/2026.
   // Uma recusa já registrada continua sendo respeitada.
   document.documentElement.dataset.marketingConsent = choice || 'automatic';
   if (choice === 'rejected') clearIdentifiers();
-  else loadMeta();
-  if (choice === 'accepted') loadCakto();
+  else {
+    loadMeta();
+    loadCakto();
+  }
   // O disparo inicial não depende da presença ou do clique no aviso.
   if (!banner || !accept || !reject) return;
   const close = () => { banner.hidden = true; if (trigger) trigger.focus(); };
