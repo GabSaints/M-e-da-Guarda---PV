@@ -1,3 +1,15 @@
+# Experiência guiada — publicação autorizada | 02/12/2026
+
+- Proprietário aprovou substituir a página pela experiência guiada. Sete situações, três idades e quatro respostas por situação. Preço somente na oferta e trilha flexível de sete dias.
+- index.html usa experiencia.css e flow.js; estilos antigos preservados para políticas e amostra. Checkout real em link, com cinco UTMs e identificadores de campanha.
+- config.js e marketing.js preservados: Meta PageView e Cakto na abertura, salvo desativação salva. Metatag Meta estática no head e políticas no rodapé.
+- 84 percursos comerciais verificados em VM; três estados de compartilhamento testados sem duplicar scripts/PageView. Navegador local confirmou Meta e Cakto loaded antes de qualquer escolha e checkout com as cinco UTMs.
+- Nenhum Purchase ou InitiateCheckout artificial adicionado à página. Recebimento e atribuição nos painéis Meta e Cakto requer consulta nesses serviços. Nenhum pagamento ou entrega executado.
+- Acesso vitalício e atualizações incluídas conforme informação do proprietário. Progresso retomado por arquivo conforme recurso real do app.
+- Backup local e evidências em publicacao-experiencia-2026-12-02/.
+
+---
+
 # Cakto e Meta automáticos | 30/11/2026
 
 - Proprietário solicitou que ambos carreguem na abertura, sem depender de novo aceite. Meta e Cakto iniciam em estado automatic quando não há preferência anterior.

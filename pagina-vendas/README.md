@@ -1,3 +1,7 @@
+# Página de vendas — experiência guiada | 02/12/2026
+
+Página inicial em index.html, com experiencia.css e flow.js. Prévia comercial: node preview-publicacao.cjs, http://localhost:4199/. Checkout real configurado. Meta e Cakto mantêm carregamento automático, respeitando desativação salva. A navegação conserva a query de campanha e o CTA recebe UTMs e identificadores.
+
 # Mãe da Guarda | Página, políticas e rastreamento
 
 Atualização de 26/11/2026. Projeto estático em HTML, CSS e JavaScript, publicado pela integração GitHub/Vercel.
