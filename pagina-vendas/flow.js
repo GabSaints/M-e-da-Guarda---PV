@@ -300,10 +300,64 @@
       return window.caktoTracker?.decorate?window.caktoTracker.decorate(url.href):url.href;
     }catch{return '';}
   };
-  const purchaseLink=()=>{const href=checkoutHref();return href?'<a class="button primary" data-buy href="'+escape(href)+'" rel="noopener noreferrer">Quero meu app com acesso vitalício</a>':'<p>Não foi possível abrir o checkout. Atualize a página e tente novamente.</p>';};
-  const offer=()=>{
-    return '<section class="offer app-offer"><span class="eyebrow">MÃE DA GUARDA · APP COM ACESSO VITALÍCIO</span><h1 tabindex="-1">Um guia de bolso.<br><em>Para as conversas de uma vida.</em></h1><p class="offer-intro">Abra no celular. Encontre uma orientação. Volte quando precisar.</p><div class="app-showcase"><figure class="lifestyle"><img src="/assets/mae-consulta-app.jpg" alt="Cena ilustrativa de uma mãe sorrindo ao consultar o celular"><figcaption>Imagem ilustrativa.</figcaption></figure><figure class="phone-frame"><div class="phone-speaker" aria-hidden="true"></div><img src="/assets/app-real-celular.jpg" alt="Tela real do app Mãe da Guarda com guia por idade e situação"><figcaption>Tela real do app</figcaption></figure><span class="floating-note"><span aria-hidden="true">✳</span> Seu apoio, sempre à mão.</span></div><div class="lifetime-strip"><strong>Acesso vitalício</strong><span>Pagamento único. Sem mensalidade.</span></div><ul class="app-features"><li><span aria-hidden="true">◇</span><div><strong>Guia por situação e idade</strong><small>Escolha o contexto. Adapte as palavras.</small></div></li><li><span aria-hidden="true">◷</span><div><strong>Trilha de sete dias</strong><small>Pequenas ações, no ritmo de vocês.</small></div></li><li><span aria-hidden="true">✓</span><div><strong>Seu progresso para retomar</strong><small>Baixe a trilha e reabra o arquivo quando quiser.</small></div></li><li><span aria-hidden="true">“</span><div><strong>Frases e ferramentas de conversa</strong><small>Referências práticas para consultar no dia a dia.</small></div></li><li><span aria-hidden="true">↻</span><div><strong>Atualizações incluídas</strong><small>Novos conteúdos sobre os desafios da infância atual.</small></div></li><li><span aria-hidden="true">⌁</span><div><strong>No celular, sem complicar</strong><small>Acesse pelo navegador e consulte quando precisar.</small></div></li></ul><div class="offer-box compact-offer"><span class="eyebrow">SEU APP MÃE DA GUARDA</span><h2>Mais clareza para orientar.<br><em>Um apoio para continuar.</em></h2><p class="offer-price">R$ 19,90 <span>· pagamento único</span></p>'+purchaseLink()+'<p class="guarantee">Garantia de satisfação de sete dias.</p></div><p class="offer-footnote">A trilha é flexível. O progresso é retomado por arquivo; marcações de ferramentas podem ficar neste navegador.</p><div class="actions">'+button(state.response?'Rever minha orientação':'Experimentar uma conversa',state.response?'orientacao':'situacao',true)+'</div></section>';
+  const purchaseLink = () => {
+    const href = checkoutHref();
+    return href
+      ? '<a class="button primary" data-buy href="' + escape(href) + '" rel="noopener noreferrer" aria-describedby="guia-na-biblioteca">Quero liberar meu Guia</a>'
+      : '<p>Não foi possível abrir o checkout. Atualize a página e tente novamente.</p>';
   };
+
+  const offer = () => `
+    <section class="offer app-offer">
+      <span class="eyebrow">GUIA MÃE DA GUARDA · ACESSO VITALÍCIO</span>
+      <h1 tabindex="-1">Saiba o que dizer.<br><em>E como orientar seu filho.</em></h1>
+      <p class="offer-intro">Um guia para consultar no celular quando a conversa travar ou você não souber como ajudar.</p>
+      <p class="offer-access">A compra libera o Guia na sua biblioteca da <strong>Comunidade Mãe da Guarda</strong>. Sua conta na comunidade é gratuita e você pode participar sempre que quiser.</p>
+      <div class="app-showcase"><figure class="lifestyle"><img src="/assets/mae-consulta-app.jpg" alt="Cena ilustrativa de uma mãe sorrindo ao consultar o celular"><figcaption>Imagem ilustrativa.</figcaption></figure><figure class="phone-frame"><div class="phone-speaker" aria-hidden="true"></div><img src="/assets/app-real-celular.jpg" alt="Tela real do app Mãe da Guarda com guia por idade e situação"><figcaption>Tela do Guia</figcaption></figure><span class="floating-note"><span aria-hidden="true">✳</span> Seu apoio, sempre à mão.</span></div>
+      <div class="lifetime-strip"><strong>Guia com acesso vitalício</strong><span>Pagamento único. Sem mensalidade.</span></div>
+
+      <section class="offer-benefits" aria-labelledby="offer-benefits-title">
+        <h2 id="offer-benefits-title">O que você encontra na sua conta</h2>
+        <ul class="offer-benefit-pair">
+          <li><strong>O Guia na sua biblioteca</strong><p>Consulte o material da sua compra sempre que precisar preparar uma conversa ou orientar seu filho.</p></li>
+          <li><strong>A comunidade no dia a dia</strong><p>Use sua conta gratuita para trocar experiências e guardar ideias de outras mães.</p></li>
+        </ul>
+        <ul class="app-features"><li><span aria-hidden="true">◇</span><div><strong>Guia por situação e idade</strong><small>Escolha o contexto. Adapte as palavras.</small></div></li><li><span aria-hidden="true">◷</span><div><strong>Trilha de sete dias</strong><small>Pequenas ações, no ritmo de vocês.</small></div></li><li><span aria-hidden="true">✓</span><div><strong>Seu progresso para retomar</strong><small>Baixe a trilha e reabra o arquivo quando quiser.</small></div></li><li><span aria-hidden="true">“</span><div><strong>Frases e ferramentas de conversa</strong><small>Referências práticas para consultar no dia a dia.</small></div></li><li><span aria-hidden="true">↻</span><div><strong>Atualizações incluídas</strong><small>Novos conteúdos sobre os desafios da infância atual.</small></div></li><li><span aria-hidden="true">⌁</span><div><strong>No celular, sem complicar</strong><small>Acesse pelo navegador e consulte quando precisar.</small></div></li></ul>
+      </section>
+
+      <section class="community-section" aria-labelledby="community-title">
+        <div class="community-intro">
+          <div>
+            <h2 id="community-title">Seu espaço <em>entre mães.</em></h2>
+            <p>Encontre outras mães que, assim como você, querem cuidar dos seus maiores tesouros e fortalecer o vínculo com os filhos.</p>
+            <p class="community-access">Você pode criar uma conta gratuita mesmo sem comprar o Guia.</p>
+          </div>
+          <figure class="community-photo">
+            <img src="/assets/maes-conversando.jpg" alt="Duas mães conversando em um sofá iluminado pela luz do dia" width="1672" height="941" loading="lazy" decoding="async">
+            <figcaption>Imagem ilustrativa.</figcaption>
+          </figure>
+        </div>
+        <ul class="community-topics">
+          <li><h3>Converse com quem vive desafios parecidos</h3><p>Troque experiências sobre a rotina, os limites em casa e as mudanças de cada fase dos filhos.</p></li>
+          <li><h3>Leve ideias simples para casa</h3><p>Encontre e compartilhe brincadeiras, passeios e pequenos rituais em família. Salve as ideias que quiser experimentar.</p></li>
+          <li><h3>Compartilhe dúvidas e pequenas conquistas</h3><p>Abra uma conversa quando estiver em dúvida ou conte como foi aquele dia em que você e seu filho conseguiram se escutar melhor.</p></li>
+          <li><h3>Participe no seu ritmo</h3><p>Leia, publique, curta, comente, siga outras mães e volte às conversas que guardou.</p></li>
+        </ul>
+      </section>
+
+      <div class="offer-box compact-offer">
+        <span class="eyebrow">GUIA MÃE DA GUARDA</span>
+        <h2>Tenha o Guia à mão<br><em>quando precisar conversar.</em></h2>
+        <p id="guia-na-biblioteca" class="purchase-access">A compra libera o Guia com acesso vitalício na sua biblioteca. Com a mesma conta gratuita, você pode participar da Comunidade Mãe da Guarda.</p>
+        <p class="offer-price">R$ 19,90 <span>· pagamento único</span></p>
+        ${purchaseLink()}
+        <p class="guarantee">Garantia de satisfação de sete dias.</p>
+      </div>
+      <p class="offer-footnote">A trilha é flexível. O progresso é retomado por arquivo. As marcações de ferramentas podem ficar neste navegador.</p>
+      <div class="actions">${button(state.response ? 'Rever minha orientação' : 'Experimentar uma conversa', state.response ? 'orientacao' : 'situacao', true)}</div>
+    </section>
+  `;
+
   const result=()=>{
     const entry=context();
     return '<section class="result visual-result"><span class="eyebrow">UM AJUSTE NA RESPOSTA. MAIS CUIDADO NA CONVERSA.</span><h1 tabindex="-1">'+escape(entry.heading)+'</h1><div class="offer-summary"><span class="tag">'+escape(entry.tag)+'</span><span class="tag">'+escape(ages[state.age])+'</span></div><div class="feedback"><div class="card-label"><span class="alert-symbol" aria-hidden="true">!</span><span>O PONTO DE ATENÇÃO</span></div><blockquote class="chosen-response">'+escape(entry.responses[state.response])+'</blockquote><p>'+escape(entry.intentions[state.response])+'</p><div class="response-alert"><p>'+escape(entry.adjustments[state.response])+'</p></div></div><div class="turn-marker" aria-hidden="true">↓</div><div class="say"><div class="card-label"><span class="care-symbol" aria-hidden="true">✳</span><span>UMA FORMA MAIS CUIDADOSA DE RESPONDER</span></div><blockquote>'+escape(entry.prompts[state.age])+'</blockquote><p>'+escape(ageNotes[state.age])+'</p><button type="button" class="copy-response" data-copy-response>Copiar esta sugestão</button><span class="copy-status" role="status" aria-live="polite"></span></div><p class="why-it-helps">'+escape(entry.why)+'</p><div class="method-cards" aria-label="Como continuar a conversa"><div><span>01</span><strong>Reconheça</strong><p>Mostre que ouviu antes de corrigir.</p></div><div><span>02</span><strong>Escute</strong><p>Uma pergunta por vez. Sem concluir antes.</p></div><div><span>03</span><strong>Combine</strong><p>Um próximo passo, com cuidado e limites.</p></div></div><div class="next-action"><span class="eyebrow">PARA A CONVERSA DE HOJE</span><p>'+escape(entry.today)+'</p></div><details class="continuation"><summary>E se ele não quiser falar agora?</summary><p>'+escape(entry.continuation)+'</p></details><div class="care"><p>'+escape(entry.care)+'</p></div><div class="bridge"><span class="eyebrow">A PRIMEIRA CONVERSA É SÓ O COMEÇO.</span><h2>Depois de abrir espaço,<br><em>saiba como continuar.</em></h2><p>Uma boa conversa pode abrir uma porta. Mas estar presente também é voltar ao assunto, perceber o que mudou e ajustar o apoio nos dias seguintes.</p><p>Para você não ficar sem saber o que fazer depois, o Mãe da Guarda traz uma trilha de sete dias: pequenas ações para observar, conversar e acompanhar, com liberdade para pausar, repetir e seguir no ritmo de vocês.</p><div class="actions">'+button('Quero conhecer a trilha de sete dias','oferta')+'</div><p class="guarantee">Garantia de satisfação de sete dias.</p></div></section>';

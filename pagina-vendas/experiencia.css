@@ -12,3 +12,26 @@ main h1:focus{outline:none}@media(min-width:641px) and (max-width:900px){.intro{
 .privacy-banner{position:fixed;inset:auto 20px 20px;z-index:20;max-width:1080px;margin:auto;background:var(--white);color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:22px 24px;box-shadow:0 10px 45px #30283238;display:flex;align-items:center;gap:24px}.privacy-banner h2{font-size:1rem;margin:0 0 8px}.privacy-banner p{font-size:.875rem;line-height:1.65;margin:0;max-width:680px}.privacy-banner a{text-underline-offset:3px}.privacy-actions{display:flex;gap:10px;flex-shrink:0}.privacy-actions .button{max-width:150px;min-height:52px;background:var(--cream);border:1px solid var(--berry);color:var(--plum);box-shadow:none}.privacy-preferences{font:inherit;font-size:.8125rem;background:none;border:0;padding:0;color:inherit;text-decoration:underline;cursor:pointer;text-align:left}.privacy-preferences:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
 
 .legal-links{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:12px;margin:18px 0}.legal-links a,.legal-links button{font-size:.75rem}.privacy-banner h2{font:700 .9375rem/1.5 "DM Sans",Arial,sans-serif;letter-spacing:0}.privacy-banner p{font-size:.8125rem}.privacy-banner{padding:18px 20px}.footer #seller-line{margin-top:22px}@media(max-width:900px){.privacy-banner{display:block}.privacy-actions{margin-top:14px}.privacy-actions .button{max-width:none;flex:1}}@media(max-width:640px){.privacy-banner{inset:auto 10px 10px;padding:16px;max-height:65vh;overflow:auto}.privacy-actions .button{font-size:.75rem;padding:11px 8px;min-height:44px}}
+
+.offer-access { max-width: 60ch; }
+.offer-benefits { margin: 32px 0 36px; }
+.offer-benefit-pair, .community-topics { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.offer-benefit-pair li { padding: 18px; border: 1px solid var(--line); border-radius: 12px; background: var(--white); }
+.offer-benefit-pair strong, .community-topics h3 { color: var(--plum); font-size: 1rem; line-height: 1.45; }
+.offer-benefit-pair p, .community-topics p { margin: 6px 0 0; font-size: .875rem; line-height: 1.65; }
+.community-section { margin: 34px 0; padding: clamp(20px, 4vw, 32px); border: 1px solid var(--line); border-radius: 18px; background: #f3e9e5; }
+.community-intro { display: grid; grid-template-columns: .9fr 1.1fr; align-items: center; gap: 24px; }
+.community-intro h2 { margin-top: 0; }
+.community-access { font-size: .875rem; color: var(--plum); font-weight: 700; }
+.community-photo { margin: 0; }
+.community-photo img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 12px; }
+.community-photo figcaption { margin-top: 6px; color: var(--muted); font-size: .75rem; }
+.community-topics { margin: 24px 0 0; }
+.community-topics li { padding-top: 14px; border-top: 1px solid var(--line); }
+.community-topics h3 { margin: 0; }
+.compact-offer .purchase-access { color: #f0e4eb; max-width: 57ch; }
+@media (max-width: 640px) {
+  .offer-benefit-pair, .community-intro, .community-topics { grid-template-columns: 1fr; }
+  .community-intro { gap: 12px; }
+  .community-intro p:last-child { margin-bottom: 4px; }
+}
