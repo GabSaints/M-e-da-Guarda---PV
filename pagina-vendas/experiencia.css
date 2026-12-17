@@ -35,3 +35,7 @@ main h1:focus{outline:none}@media(min-width:641px) and (max-width:900px){.intro{
   .community-intro { gap: 12px; }
   .community-intro p:last-child { margin-bottom: 4px; }
 }
+
+.brand-icon.site-logo { display: inline-block; vertical-align: middle; object-fit: cover; background: #050b22; }
+.care-symbol.site-logo, .floating-note .note-logo { object-fit: cover; background: #050b22; }
+.floating-note .note-logo { width: 24px; height: 24px; flex: 0 0 24px; border-radius: 50%; }
