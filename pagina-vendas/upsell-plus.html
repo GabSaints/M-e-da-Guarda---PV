@@ -7,7 +7,7 @@
   <title>Mãe da Guarda Plus | Mãe da Guarda</title>
   <link rel="icon" type="image/png" href="/assets/logo-mae-da-guarda.png">
   <link rel="stylesheet" href="/ofertas.css">
-  <script src="/ofertas-config.js" defer></script>
+  <script src="https://caktoscripts.nyc3.cdn.digitaloceanspaces.com/upsell.js" defer></script>
 </head>
 <body class="plus">
   <header class="site-header">
@@ -48,10 +48,20 @@
     <section class="section checkout-card" id="oferta" aria-labelledby="plus-oferta">
       <p class="eyebrow">Oferta desta etapa</p>
       <h2 id="plus-oferta">Três meses de Mãe da Guarda Plus</h2>
-      <p class="price"><strong>R$ 97,00</strong><span>Pagamento único por três meses</span></p>
-      <p class="renewal" id="plus-condicoes"><strong>Sem renovação automática.</strong> Depois dos três meses, você pode contratar separadamente a assinatura de R$ 39,90 por mês, se autorizar expressamente.</p>
-      <a class="button" data-destination="plus.aceitar" role="link" aria-disabled="true" aria-describedby="plus-condicoes">Quero 3 meses de Plus por R$ 97</a>
-      <a class="skip" data-destination="plus.recusar" href="/conclusao-ofertas.html">Continuar sem adicionar o Plus</a>
+      <p class="price"><strong>R$ 97,00</strong><span>A cada três meses</span></p>
+      <p class="renewal" id="plus-condicoes"><strong>Assinatura com renovação automática de R$ 97,00 a cada três meses até o cancelamento.</strong> Ao aceitar, você autoriza a cobrança recorrente. Você pode cancelar pelo <a href="https://assinatura.cakto.com.br/" target="_blank" rel="noopener noreferrer">portal de assinaturas da Cakto</a>.</p>
+      <cakto-upsell-buttons>
+        <cakto-upsell-accept
+          bg-color="#dcb76b"
+          text-color="#2e210b"
+          upsell-accept-url="https://www.maedaguarda.com.br/conclusao-ofertas.html"
+          offer-id="3du7865"
+          offer-type="upsell"
+          upsell-reject-url="https://www.maedaguarda.com.br/conclusao-ofertas.html" aria-describedby="plus-condicoes"
+        >Assinar o Plus por R$ 97,00 a cada três meses</cakto-upsell-accept>
+        <cakto-upsell-reject upsell-reject-url="https://www.maedaguarda.com.br/conclusao-ofertas.html">Continuar sem adicionar o Plus</cakto-upsell-reject>
+        <a class="skip cakto-reject-fallback" href="/conclusao-ofertas.html">Continuar sem adicionar o Plus</a>
+      </cakto-upsell-buttons>
     </section>
   </main>
   <footer class="site-footer"><a href="/termos.html">Termos</a><a href="/privacidade.html">Privacidade</a></footer>

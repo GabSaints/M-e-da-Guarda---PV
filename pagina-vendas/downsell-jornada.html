@@ -7,7 +7,7 @@
   <title>Jornada de Conexão Familiar por R$ 33,50 | Mãe da Guarda</title>
   <link rel="icon" type="image/png" href="/assets/logo-mae-da-guarda.png">
   <link rel="stylesheet" href="/ofertas.css">
-  <script src="/ofertas-config.js" defer></script>
+  <script src="https://caktoscripts.nyc3.cdn.digitaloceanspaces.com/upsell.js" defer></script>
 </head>
 <body class="jornada downsell">
   <header class="site-header">
@@ -46,8 +46,18 @@
       <p class="downsell-price"><span>De <del>R$ 67,00</del></span> <strong>por R$ 33,50</strong></p>
       <p class="downsell-payment" id="downsell-condicoes">À vista, em pagamento único.</p>
       <p class="downsell-exclusive">Esta é uma oferta única desta etapa. Depois de seguir, você não poderá adquirir a Jornada pelo mesmo preço.</p>
-      <a class="button" data-destination="downsell.aceitar" role="link" aria-disabled="true" aria-describedby="downsell-condicoes">Quero a Jornada completa por R$ 33,50</a>
-      <a class="skip" data-destination="downsell.recusar" href="/upsell-plus.html">Continuar sem adicionar a Jornada</a>
+      <cakto-upsell-buttons>
+        <cakto-upsell-accept
+          bg-color="#512d48"
+          text-color="#ffffff"
+          upsell-accept-url="https://www.maedaguarda.com.br/upsell-plus.html"
+          offer-id="mgo7fbw"
+          offer-type="downsell"
+          upsell-reject-url="https://www.maedaguarda.com.br/upsell-plus.html" aria-describedby="downsell-condicoes"
+        >Quero a Jornada completa por R$ 33,50</cakto-upsell-accept>
+        <cakto-upsell-reject upsell-reject-url="https://www.maedaguarda.com.br/upsell-plus.html">Continuar sem adicionar a Jornada</cakto-upsell-reject>
+        <a class="skip cakto-reject-fallback" href="/upsell-plus.html">Continuar sem adicionar a Jornada</a>
+      </cakto-upsell-buttons>
       <p class="small">Se você seguir sem a Jornada, seu Guia continua garantido.</p>
     </section>
   </main>

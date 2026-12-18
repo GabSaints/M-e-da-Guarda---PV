@@ -94,3 +94,21 @@ figcaption { font-size: .76rem; color: var(--muted); margin-top: 5px; }
   .benefits { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .day-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
+
+cakto-upsell-buttons {
+  display: grid;
+  width: min(100%, 440px);
+  margin-inline: auto;
+  gap: 8px;
+}
+cakto-upsell-accept:not(:defined),
+cakto-upsell-reject:not(:defined),
+cakto-upsell-reject:defined + .cakto-reject-fallback { display: none; }
+cakto-upsell-accept::part(button),
+cakto-upsell-reject::part(button) {
+  width: 100%;
+  min-height: 44px;
+  font-family: inherit;
+  white-space: normal;
+}
+cakto-upsell-accept::part(button) { min-height: 53px; }
