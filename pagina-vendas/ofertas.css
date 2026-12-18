@@ -47,16 +47,16 @@ figcaption { font-size: .76rem; color: var(--muted); margin-top: 5px; }
 .day-grid { display: grid; gap: 10px; }
 .day-grid p:last-child { margin-bottom: 0; }
 .reflection { padding: 14px 16px; margin: 18px 0 0; border-left: 3px solid var(--gold); background: var(--panel); }
-.checkout-card { text-align: center; padding: clamp(17px, 4vw, 34px); border-radius: 16px; background: var(--ink); color: #fff; scroll-margin-top: 16px; }
+.checkout-card { text-align: center; padding: clamp(17px, 4vw, 34px); border-radius: 16px; background: linear-gradient(145deg, #edf8ef, #faf6e5); border: 1px solid #c9dfcb; color: #193c2b; scroll-margin-top: 16px; }
 .checkout-card > p { margin-inline: auto; }
 .checkout-card .button { background: #e4bd75; color: #291c10; }
-.checkout-card .eyebrow { color: #f4d998; }
+.checkout-card .eyebrow { color: #276047; }
 .price strong, .price span { display: block; }
 .price strong { font-size: 2.25rem; }
 .price span { font-size: .9rem; }
 .renewal { font-size: .98rem; }
 .skip { display: flex; align-items: center; justify-content: center; min-height: 44px; margin: 8px 0; text-underline-offset: 3px; }
-.checkout-card a:focus-visible { outline-color: #ffe3a9; }
+.checkout-card a:focus-visible { outline-color: #156942; }
 .small { font-size: .76rem; opacity: .9; }
 .elo-demo { max-width: 575px; margin: 27px auto 0; padding: 15px; background: var(--tint); border: 1px solid var(--line); border-radius: 16px; }
 .elo-name { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 4px 10px; color: var(--accent); font-weight: 800; }
@@ -84,12 +84,12 @@ figcaption { font-size: .76rem; color: var(--muted); margin-top: 5px; }
 .downsell-card { max-width: 540px; margin-inline: auto; }
 .downsell-card .small:last-child { margin-bottom: 0; }
 .downsell-price { display: flex; align-items: baseline; justify-content: center; flex-wrap: wrap; gap: 0 10px; margin-bottom: 0; }
-.downsell-price span { color: #f3e4ee; }
+.downsell-price span { color: #385a47; }
 .downsell-price strong { font-size: clamp(1.55rem, 6vw, 2.2rem); }
 .downsell-payment { font-size: .9rem; }
 .downsell-intro-price { color: var(--accent); }
 .downsell-choice { max-width: 60ch; margin: 20px auto 0; padding: 16px; border-radius: 10px; background: var(--tint); }
-.downsell-exclusive { color: #f3e4ee; font-size: .92rem; }
+.downsell-exclusive { color: #385a47; font-size: .92rem; }
 @media (min-width: 700px) {
   .benefits { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .day-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -112,3 +112,22 @@ cakto-upsell-reject::part(button) {
   white-space: normal;
 }
 cakto-upsell-accept::part(button) { min-height: 53px; }
+
+.benefits-illustrated { gap: 16px; }
+.benefits-illustrated li { min-width: 0; padding: 0; }
+.benefits-illustrated img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 9px 9px 0 0;
+  background: #f0ede4;
+}
+.benefits-illustrated li div { padding: 15px 18px; }
+.plus .checkout-card { background: linear-gradient(135deg, #e8f8ec 0%, #f7f9e7 52%, #fff2d6 100%); }
+.plus-savings { color: #125f38; font-size: 1.12rem; font-weight: 650; }
+.plus-savings span { color: #385a47; font-size: .88rem; font-weight: 400; }
+.plus-terms { max-width: 46ch; margin: 0 auto 20px; font-size: .92rem; }
+.plus-terms p { margin-bottom: 8px; }
+.plus-terms a { text-underline-offset: 3px; }
